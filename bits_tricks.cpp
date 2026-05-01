@@ -126,6 +126,7 @@ void solve() {
 
 
 
+<<<<<<< HEAD
       // Bitwise AND (&)
   int and_result = 12 & 25;  // 12 (binary 1100) & 25 (binary 11001) = 8 (binary 1000)
   cout << "AND result: " << and_result << '\n'; // Output: 8
@@ -172,6 +173,19 @@ void solve() {
 
 
      
+=======
+    int count = 0;
+    while (n)
+    {
+        // clear the right most set bit 
+        // n-1  m/eans right most set bits on to off and right most set bits off to on
+        n = n & (n - 1);
+        count++;
+    }
+  
+    
+    cout<< count <<nl;
+>>>>>>> fa3da91 ( add algorithm)
 
 }
 
